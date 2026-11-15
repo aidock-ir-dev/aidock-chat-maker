@@ -28,6 +28,14 @@
 
 <p align="center"><img src="assets/styles.jpg" alt="سبک‌های چت"></p>
 
+## ابزارهای دیگر آی‌داک
+
+- ✨ [پرامپت‌ساز آی‌داک](https://github.com/aidock-ir-dev/aidock-prompt-builder): فارسی انتخاب کن، پرامپت انگلیسی سینمایی بگیر
+- 📱 [ماکاپ‌ساز آی‌داک](https://github.com/aidock-ir-dev/aidock-mockup): عکس و ویدیوت توی قاب گوشی، لپ‌تاپ و مرورگر
+- 🎨 [رنگ‌یاب آی‌داک](https://github.com/aidock-ir-dev/aidock-palette): پالت رنگ هر عکس، ویدیو یا گیف
+
+همه‌ی ابزارها یه‌جا: [github.com/aidock-ir-dev](https://github.com/aidock-ir-dev) · کلی پرامپت فارسیِ تست‌شده: [aidock.ir](https://aidock.ir)
+
 ## مجوز
 
 © ۱۴۰۵ [aidock.ir](https://aidock.ir). همه‌ی حقوق محفوظ است؛ جزئیات در [LICENSE](LICENSE).
