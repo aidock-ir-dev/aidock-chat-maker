@@ -30,6 +30,7 @@
 
 ## ابزارهای دیگر آی‌داک
 
+- 🔮 [فال حافظ آی‌داک](https://github.com/aidock-ir-dev/aidock-fal-hafez): فال حافظ با نستعلیق، دکلمه‌ی واقعی و خروجی استوری یلدا
 - ✨ [پرامپت‌ساز آی‌داک](https://github.com/aidock-ir-dev/aidock-prompt-builder): فارسی انتخاب کن، پرامپت انگلیسی سینمایی بگیر
 - 📱 [ماکاپ‌ساز آی‌داک](https://github.com/aidock-ir-dev/aidock-mockup): عکس و ویدیوت توی قاب گوشی، لپ‌تاپ و مرورگر
 - 🎨 [رنگ‌یاب آی‌داک](https://github.com/aidock-ir-dev/aidock-palette): پالت رنگ هر عکس، ویدیو یا گیف
